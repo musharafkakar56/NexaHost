@@ -1,0 +1,61 @@
+body{
+    background-color: #0F172A;
+    margin: 0;
+    padding: 0;
+}
+.logo{
+    width: 120px;
+    cursor: pointer;
+    
+}
+.web{
+    text-align: center;
+    color: rgb(252, 104, 6);
+    font-size: 100px;
+}
+.para-1{
+    text-align: center;
+    color: white;
+    margin-top: -40px;
+    font-family: Bahnschrift SemiBold;
+}
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    justify-content: center;
+    margin-top: -10px;
+    background-color: #07111f;
+    padding: 15px;
+    border-top: 2px solid #d4af37;
+    border-bottom: 2px solid #d4af37;
+}
+
+.menu li a {
+    color: white;
+    text-decoration: none;
+    opacity: 1;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.menu li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background-color: #d4af37;
+    transition: width 0.5s ease;
+    border-radius: 5px;
+}
+
+.menu li a:hover::after {
+    width: 100%;
+}
+
+.menu li a:hover {
+    color: #d4af37;
+}
+
